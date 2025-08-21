@@ -1,0 +1,47 @@
+group 'com.tencent.cloud.asr.plugin.asr_plugin'
+version '1.0'
+
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+        maven { url 'https://storage.googleapis.com/download.flutter.io' }
+    }
+
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.7.0'
+    }
+}
+
+rootProject.allprojects {
+    repositories {
+        google()
+        mavenCentral()
+        flatDir {
+            dirs project(':asr_plugin').files('libs')
+        }
+        maven { url 'https://storage.googleapis.com/download.flutter.io' }
+    }
+
+}
+
+apply plugin: 'com.android.library'
+
+android {
+    namespace 'com.tencent.cloud.asr.plugin.asr_plugin'
+    compileSdkVersion 34
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    defaultConfig {
+        minSdkVersion 21
+    }
+}
+
+dependencies {
+    implementation 'com.squareup.okhttp3:okhttp:4.2.2'
+    implementation(name: 'asr-realtime-release', ext: 'aar')
+}

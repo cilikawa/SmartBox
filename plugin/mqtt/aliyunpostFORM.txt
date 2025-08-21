@@ -1,0 +1,2 @@
+设备端向阿里云平台发送状态：
+{"method":"thing.event.property.post","params":{  "alert":0}}

@@ -1,0 +1,42 @@
+{
+    "RequestId": "5321D61C-C6BA-5CCB-B1FB-888821D81EDD",
+    "Data": {
+      "NextValid": false,
+      "List": {
+        "PropertyStatusDataInfo": [
+          {
+            "Identifier": "key0",
+            "Value": "{\"data\":1}",
+            "Time": 1748509223218
+          },
+          {
+            "Identifier": "key1",
+            "Value": "{\"data\":1}",
+            "Time": 1748509234281
+          },
+          {
+            "Identifier": "key2",
+            "Value": "{\"data\":7}",
+            "Time": 1748509232321
+          },
+          {
+            "Identifier": "key3",
+            "Value": "{\"data\":0}",
+            "Time": 1748023518107
+          },
+          {
+            "Identifier": "key4",
+            "Value": "{\"data\":3}",
+            "Time": 1748508853079
+          },
+          {
+            "Identifier": "key5",
+            "Value": "{\"data\":1}",
+            "Time": 1748023518107
+          }
+        ]
+      }
+    },
+    "Code": "",
+    "Success": true
+  }

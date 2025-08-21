@@ -1,0 +1,3 @@
+{"method":"thing.event.property.post","params":{"name0":"药0"}}
+
+{"method":"thing.event.property.post","params":{"name0":"药0","name1":"药1","name2":"药2","name3":"药3","name4":"药4","name5":"药5"}}

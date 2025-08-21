@@ -1,0 +1,108 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "智能药盒APP鸿蒙端"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "智能药盒"
+    },
+    {
+      "name": "ai_app_title",
+      "value": "C知道"
+    },
+    {
+      "name": "ai_main_title",
+      "value": "全能AI医药助手"
+    },
+    {
+      "name": "ai_main_subtitle",
+      "value": "解答您的  疑问"
+    },
+    {
+      "name": "ai_main_subtitle_prefix",
+      "value": "解答您的"
+    },
+    {
+      "name": "ai_main_subtitle_suffix",
+      "value": "疑问"
+    },
+    {
+      "name": "ai_dynamic_word_1",
+      "value": "处方"
+    },
+    {
+      "name": "ai_dynamic_word_2",
+      "value": "用量"
+    },
+    {
+      "name": "ai_dynamic_word_3",
+      "value": "配伍"
+    },
+    {
+      "name": "ai_dynamic_word_4",
+      "value": "医嘱"
+    },
+    {
+      "name": "ai_dynamic_word_5",
+      "value": "问诊"
+    },
+    {
+      "name": "ai_dynamic_word_6",
+      "value": "病症"
+    },
+    {
+      "name": "ai_input_placeholder",
+      "value": "输入提问内容..."
+    },
+    {
+      "name": "ai_deep_think",
+      "value": "深度思考"
+    },
+    {
+      "name": "ai_try_ask",
+      "value": "您可以试试这样问我"
+    },
+    {
+      "name": "ai_tag_autodl",
+      "value": "autodl"
+    },
+    {
+      "name": "ai_tag_processor",
+      "value": "processor如何无水印导出"
+    },
+    {
+      "name": "ai_tag_vue",
+      "value": "v"
+    },
+    {
+      "name": "ai_tag_large_model",
+      "value": "大模型搭建"
+    },
+    {
+      "name": "ai_tag_linux_delete",
+      "value": "linux 删除文件夹"
+    },
+    {
+      "name": "ai_tag_winscq",
+      "value": "winscq"
+    },
+    {
+      "name": "ai_tag_python_env",
+      "value": "创建python虚拟环境"
+    },
+    {
+      "name": "ai_tag_linux_route",
+      "value": "linux路径怎么写"
+    },
+    {
+      "name": "microphone_permission_reason",
+      "value": "用于语音识别转文字功能"
+    }
+  ]
+}

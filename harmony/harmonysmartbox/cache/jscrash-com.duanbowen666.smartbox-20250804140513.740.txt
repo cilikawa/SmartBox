@@ -1,0 +1,25 @@
+Device info:emulator
+Build info:emulator 5.1.0.110(SP2DEVC00E110R4P11)
+Fingerprint:e7c5f200317d785e7cded9e6cf1cce15346b7bcc1e511da3d2bc0364e545dee4
+Timestamp:2025-08-04 14:05:13.740
+Module name:com.duanbowen666.smartbox
+Version:1.0.0
+VersionCode:1000000
+PreInstalled:No
+Foreground:Yes
+Pid:5461
+Uid:20020050
+Reason:TypeError
+Error name:TypeError
+Error message:@Component '@Component 'BottomTabBar'[8]': Illegal variable value error with decorated variable @Prop 'onTabChange': failed validation: 'undefined, null, number, boolean, string, or Object but not function, not V2 @ObservedV2 / @Trace class, and makeObserved return value either, attempt to assign value type: 'function', value: 'undefined'!
+Stacktrace:
+    at varValueCheckFailed (/usr1/hmos_for_system/src/increment/sourcecode/out/generic_generic_x86_64only/deveco_all_all_standard_emulator/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/stateMgmt.js:2173:1)
+    at checkIsSupportedValue (/usr1/hmos_for_system/src/increment/sourcecode/out/generic_generic_x86_64only/deveco_all_all_standard_emulator/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/stateMgmt.js:5271:1)
+    at SynchedPropertyOneWayPU (/usr1/hmos_for_system/src/increment/sourcecode/out/generic_generic_x86_64only/deveco_all_all_standard_emulator/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/stateMgmt.js:5762:1)
+    at SynchedPropertyObjectOneWayPU (/usr1/hmos_for_system/src/increment/sourcecode/out/generic_generic_x86_64only/deveco_all_all_standard_emulator/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/stateMgmt.js:0:1)
+    at BottomTabBar entry (entry/src/main/ets/common/BottomTabBar.ets:12:1)
+    at anonymous entry (entry/src/main/ets/pages/Index.ets:24:8)
+    at updateFunc (/usr1/hmos_for_system/src/increment/sourcecode/out/generic_generic_x86_64only/deveco_all_all_standard_emulator/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/stateMgmt.js:7168:1)
+    at observeComponentCreation2 (/usr1/hmos_for_system/src/increment/sourcecode/out/generic_generic_x86_64only/deveco_all_all_standard_emulator/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/stateMgmt.js:7195:1)
+    at initialRender entry (entry/src/main/ets/pages/Index.ets:24:8)
+    at initialRenderView (/usr1/hmos_for_system/src/increment/sourcecode/out/generic_generic_x86_64only/deveco_all_all_standard_emulator/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/stateMgmt.js:6831:1)
